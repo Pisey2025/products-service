@@ -1,0 +1,6 @@
+flask
+flask-sqlalchemy
+factory-boy
+faker
+behave
+requests
